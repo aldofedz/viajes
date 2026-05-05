@@ -1,0 +1,808 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viajes Andrade – Tu Aventura Comienza Aquí</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">✈</span>
+        <span class="logo-text">Viajes<strong>Andrade</strong></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="btn-nav" style="visibility:hidden;pointer-events:none;" aria-hidden="true">Reserva Ahora</a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#destinos">Destinos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto" class="btn-nav-mobile">Reserva Ahora</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('https://picsum.photos/seed/cancun-hero/1920/1080')"></div>
+      <div class="hero-slide" style="background-image:url('https://picsum.photos/seed/mountains-hero/1920/1080')"></div>
+      <div class="hero-slide" style="background-image:url('https://picsum.photos/seed/europe-hero/1920/1080')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Descubre el Mundo<br /><span>con Viajes Andrade</span></h1>
+      <p class="hero-subtitle">Experiencias únicas en los destinos más increíbles de México y Europa. Tu próxima aventura empieza aquí.</p>
+      <div class="hero-actions">
+        <a href="#destinos" class="btn-primary">Explorar Destinos</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">+2,500</span><span class="stat-label">Viajeros Felices</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Años de Experiencia</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">7</span><span class="stat-label">Destinos Exclusivos</span></div>
+      </div>
+      <div class="trust-bar">
+        <div class="trust-item">&#11088; 4.9/5 en Google</div>
+        <div class="trust-item">&#9992;&#65039; Seguro de viaje incluido</div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desplázate</span>
+      <div class="scroll-arrow"></div>
+    </div>
+    <div class="slide-dots" id="slideDots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SEARCH BAR ═══════════════════ -->
+  <section class="search-section">
+    <div class="search-card">
+      <p class="search-label">🔍 Busca tu próximo destino</p>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Ej: Cancun, Europa, Guanajuato…" autocomplete="off" />
+        <button id="searchBtn" class="search-submit">Buscar</button>
+      </div>
+      <div class="search-tags">
+        <button class="tag active" data-filter="all">Todos</button>
+        <button class="tag" data-filter="cancun">Cancún</button>
+        <button class="tag" data-filter="pueblos">Pueblos Mágicos</button>
+        <button class="tag" data-filter="guanajuato">Guanajuato</button>
+        <button class="tag" data-filter="europa">Europa</button>
+        <button class="tag" data-filter="colombia">Colombia</button>
+        <button class="tag" data-filter="peru">Perú</button>
+        <button class="tag" data-filter="brasil">Brasil</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ DESTINOS ═══════════════════ -->
+  <section class="destinos-section" id="destinos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Nuestros Destinos</p>
+        <h2 class="section-title">Elige Tu Aventura Perfecta</h2>
+        <p class="section-desc">Cada destino ha sido cuidadosamente seleccionado para ofrecerte la mejor experiencia de viaje.</p>
+      </div>
+      <div class="destinos-grid">
+
+        <div class="destino-card" data-dest="cancun">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/cancun-card/800/600" alt="Cancún" loading="lazy" />
+                <div class="destino-badge">⭐ Top Destino</div>
+                <div class="badge-urgency">¡Últimos cupos!</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="cancun">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>🌊 Playa</span><span>🇲🇽 México</span></div>
+                <h3>Cancún</h3>
+                <p>Arenas blancas, aguas turquesa y la magia del Caribe mexicano. Vive el paraíso tropical más codiciado de México.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$12,500 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🌊 Cancún</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$24,590 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$28,990 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="destino-card" data-dest="pueblos">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/pueblos-card/800/600" alt="Pueblos Mágicos" loading="lazy" />
+                <div class="destino-badge">✨ Cultura</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="pueblos">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>🏘️ Colonial</span><span>🇲🇽 México</span></div>
+                <h3>Pueblos Mágicos</h3>
+                <p>Descubre la esencia más pura de México en sus Pueblos Mágicos. Historia, gastronomía y tradición en cada rincón.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$8,900 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🏘️ Pueblos Mágicos</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$18,990 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$22,500 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="destino-card" data-dest="guanajuato">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/guanajuato-card/800/600" alt="Guanajuato" loading="lazy" />
+                <div class="destino-badge">🎭 Arte</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="guanajuato">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>🏛️ Patrimonio</span><span>🇲🇽 México</span></div>
+                <h3>Guanajuato</h3>
+                <p>Ciudad Patrimonio de la Humanidad. Callejones románticos, colores vibrantes y una cultura sin igual te esperan.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$7,500 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🎭 Guanajuato</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$16,500 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$19,800 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="destino-card" data-dest="europa">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/europa-card/800/600" alt="Europa" loading="lazy" />
+                <div class="destino-badge">🌟 Premium</div>
+                <div class="badge-urgency">Alta demanda</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="europa">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>✈️ Internacional</span><span>🌍 Europa</span></div>
+                <h3>Europa</h3>
+                <p>París, Roma, Barcelona y más. Sumérgete en la historia, la gastronomía y la arquitectura del viejo continente.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$45,000 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🌍 Europa</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$68,000 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$78,500 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="destino-card" data-dest="colombia">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/colombia-card/800/600" alt="Colombia" loading="lazy" />
+                <div class="destino-badge">🌺 Vibrante</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="colombia">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>🏙️ Ciudad</span><span>🇨🇴 Colombia</span></div>
+                <h3>Colombia</h3>
+                <p>Medellín, Cartagena y el Eje Cafetero. Un país de contrastes, cultura y paisajes que te robarán el corazón.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$22,000 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🇨🇴 Colombia</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$32,500 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$38,900 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="destino-card" data-dest="peru">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/peru-card/800/600" alt="Perú" loading="lazy" />
+                <div class="destino-badge">🏔️ Histórico</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="peru">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>🏛️ Patrimonio</span><span>🇵🇪 Perú</span></div>
+                <h3>Perú</h3>
+                <p>Machu Picchu, el Cusco imperial y la gastronomía más premiada del mundo. Una aventura ancestral te espera.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$28,000 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🇵🇪 Perú</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$38,000 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$44,500 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="destino-card" data-dest="brasil">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="destino-img-wrap">
+                <img src="https://picsum.photos/seed/brasil-card/800/600" alt="Brasil" loading="lazy" />
+                <div class="destino-badge">🎉 Tropical</div>
+                <div class="destino-overlay">
+                  <a href="#galeria" class="btn-ver" data-filter="brasil">Ver Galería</a>
+                </div>
+              </div>
+              <div class="destino-info">
+                <div class="destino-meta"><span>🌴 Playa</span><span>🇧🇷 Brasil</span></div>
+                <h3>Brasil</h3>
+                <p>Río de Janeiro, las playas de Florianópolis y la selva amazónica. El gigante de Sudamérica en todo su esplendor.</p>
+                <div class="destino-footer">
+                  <span class="price">Desde <strong>$25,000 MXN</strong></span>
+                  <a href="https://wa.me/5215512345678?text=Hola%2C%20me%20interesa%20reservar%20un%20paquete%20de%20viaje." class="btn-card btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Reservar por WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+                </div>
+                <button class="btn-mas-info">ℹ️ Más Info</button>
+              </div>
+            </div>
+            <div class="card-back">
+              <h3 class="card-back-title">🇧🇷 Brasil</h3>
+              <div class="back-prices">
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Triple</span>
+                  <span class="back-price-value">$34,500 MXN</span>
+                </div>
+                <div class="back-price-item">
+                  <span class="back-price-label">Ocupación Doble</span>
+                  <span class="back-price-value">$41,000 MXN</span>
+                </div>
+              </div>
+              <ul class="back-includes">
+                <li><span class="bi">🏨</span> Hotel 5 Diamantes</li>
+                <li><span class="bi">✈️</span> Vuelo directo</li>
+                <li><span class="bi">🌙</span> 3 noches de hotel</li>
+                <li><span class="bi">🎒</span> Maleta 10 KG</li>
+                <li><span class="bi">🚌</span> Traslado aeropuerto</li>
+                <li><span class="bi">☕</span> Desayunos incluidos</li>
+              </ul>
+              <button class="btn-volver">← Volver</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ GALERÍA ═══════════════════ -->
+  <section class="galeria-section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Galería de Fotos</p>
+        <h2 class="section-title">Inspírate y Viaja con Nosotros</h2>
+        <p class="section-desc" id="galeria-desc">Mostrando todos los destinos</p>
+      </div>
+
+      <div class="galeria-grid" id="galeriaGrid">
+
+        <!-- CANCÚN -->
+        <div class="foto-card" data-category="cancun">
+          <img src="https://picsum.photos/seed/cancun-1/600/450" alt="Cancún playa" loading="lazy" />
+          <div class="foto-overlay"><span>Cancún</span></div>
+        </div>
+        <div class="foto-card" data-category="cancun">
+          <img src="https://picsum.photos/seed/cancun-2/600/450" alt="Cancún mar" loading="lazy" />
+          <div class="foto-overlay"><span>Cancún – Mar Caribe</span></div>
+        </div>
+        <div class="foto-card" data-category="cancun">
+          <img src="https://picsum.photos/seed/cancun-3/600/450" alt="Cancún atardecer" loading="lazy" />
+          <div class="foto-overlay"><span>Cancún – Atardecer</span></div>
+        </div>
+        <div class="foto-card" data-category="cancun">
+          <img src="https://picsum.photos/seed/cancun-4/600/450" alt="Cancún resort" loading="lazy" />
+          <div class="foto-overlay"><span>Cancún – Resort</span></div>
+        </div>
+        <div class="foto-card" data-category="cancun">
+          <img src="https://picsum.photos/seed/cancun-5/600/450" alt="Cancún snorkel" loading="lazy" />
+          <div class="foto-overlay"><span>Cancún – Snorkel</span></div>
+        </div>
+        <div class="foto-card" data-category="cancun">
+          <img src="https://picsum.photos/seed/cancun-6/600/450" alt="Cancún cenote" loading="lazy" />
+          <div class="foto-overlay"><span>Cancún – Cenote</span></div>
+        </div>
+
+        <!-- PUEBLOS MÁGICOS -->
+        <div class="foto-card" data-category="pueblos">
+          <img src="https://picsum.photos/seed/pueblos-1/600/450" alt="Pueblos Mágicos" loading="lazy" />
+          <div class="foto-overlay"><span>Pueblos Mágicos</span></div>
+        </div>
+        <div class="foto-card" data-category="pueblos">
+          <img src="https://picsum.photos/seed/pueblos-2/600/450" alt="Taxco" loading="lazy" />
+          <div class="foto-overlay"><span>Taxco</span></div>
+        </div>
+        <div class="foto-card" data-category="pueblos">
+          <img src="https://picsum.photos/seed/pueblos-3/600/450" alt="Valle de Bravo" loading="lazy" />
+          <div class="foto-overlay"><span>Valle de Bravo</span></div>
+        </div>
+        <div class="foto-card" data-category="pueblos">
+          <img src="https://picsum.photos/seed/pueblos-4/600/450" alt="Tepoztlán" loading="lazy" />
+          <div class="foto-overlay"><span>Tepoztlán</span></div>
+        </div>
+
+        <!-- GUANAJUATO -->
+        <div class="foto-card" data-category="guanajuato">
+          <img src="https://picsum.photos/seed/gto-1/600/450" alt="Guanajuato ciudad" loading="lazy" />
+          <div class="foto-overlay"><span>Guanajuato Ciudad</span></div>
+        </div>
+        <div class="foto-card" data-category="guanajuato">
+          <img src="https://picsum.photos/seed/gto-2/600/450" alt="Guanajuato callejón" loading="lazy" />
+          <div class="foto-overlay"><span>Callejón del Beso</span></div>
+        </div>
+        <div class="foto-card" data-category="guanajuato">
+          <img src="https://picsum.photos/seed/gto-3/600/450" alt="Guanajuato teatro" loading="lazy" />
+          <div class="foto-overlay"><span>Teatro Juárez</span></div>
+        </div>
+        <div class="foto-card" data-category="guanajuato">
+          <img src="https://picsum.photos/seed/gto-4/600/450" alt="Guanajuato noche" loading="lazy" />
+          <div class="foto-overlay"><span>Guanajuato de Noche</span></div>
+        </div>
+
+        <!-- EUROPA -->
+        <div class="foto-card" data-category="europa">
+          <img src="https://picsum.photos/seed/europa-1/600/450" alt="Europa" loading="lazy" />
+          <div class="foto-overlay"><span>Europa</span></div>
+        </div>
+        <div class="foto-card" data-category="europa">
+          <img src="https://picsum.photos/seed/europa-2/600/450" alt="París" loading="lazy" />
+          <div class="foto-overlay"><span>París, Francia</span></div>
+        </div>
+        <div class="foto-card" data-category="europa">
+          <img src="https://picsum.photos/seed/europa-3/600/450" alt="Roma" loading="lazy" />
+          <div class="foto-overlay"><span>Roma, Italia</span></div>
+        </div>
+        <div class="foto-card" data-category="europa">
+          <img src="https://picsum.photos/seed/europa-4/600/450" alt="Barcelona" loading="lazy" />
+          <div class="foto-overlay"><span>Barcelona, España</span></div>
+        </div>
+        <div class="foto-card" data-category="europa">
+          <img src="https://picsum.photos/seed/europa-5/600/450" alt="Amsterdam" loading="lazy" />
+          <div class="foto-overlay"><span>Amsterdam, Países Bajos</span></div>
+        </div>
+        <div class="foto-card" data-category="europa">
+          <img src="https://picsum.photos/seed/europa-6/600/450" alt="Santorini" loading="lazy" />
+          <div class="foto-overlay"><span>Santorini, Grecia</span></div>
+        </div>
+
+        <!-- COLOMBIA -->
+        <div class="foto-card" data-category="colombia">
+          <img src="https://picsum.photos/seed/colombia-1/600/450" alt="Colombia" loading="lazy" />
+          <div class="foto-overlay"><span>Colombia</span></div>
+        </div>
+        <div class="foto-card" data-category="colombia">
+          <img src="https://picsum.photos/seed/colombia-2/600/450" alt="Cartagena" loading="lazy" />
+          <div class="foto-overlay"><span>Cartagena de Indias</span></div>
+        </div>
+        <div class="foto-card" data-category="colombia">
+          <img src="https://picsum.photos/seed/colombia-3/600/450" alt="Medellín" loading="lazy" />
+          <div class="foto-overlay"><span>Medellín, la Ciudad de la Eterna Primavera</span></div>
+        </div>
+        <div class="foto-card" data-category="colombia">
+          <img src="https://picsum.photos/seed/colombia-4/600/450" alt="Eje Cafetero" loading="lazy" />
+          <div class="foto-overlay"><span>Eje Cafetero</span></div>
+        </div>
+        <div class="foto-card" data-category="colombia">
+          <img src="https://picsum.photos/seed/colombia-5/600/450" alt="Bogotá" loading="lazy" />
+          <div class="foto-overlay"><span>Bogotá</span></div>
+        </div>
+        <div class="foto-card" data-category="colombia">
+          <img src="https://picsum.photos/seed/colombia-6/600/450" alt="Tayrona" loading="lazy" />
+          <div class="foto-overlay"><span>Parque Tayrona</span></div>
+        </div>
+
+        <!-- PERÚ -->
+        <div class="foto-card" data-category="peru">
+          <img src="https://picsum.photos/seed/peru-1/600/450" alt="Machu Picchu" loading="lazy" />
+          <div class="foto-overlay"><span>Machu Picchu</span></div>
+        </div>
+        <div class="foto-card" data-category="peru">
+          <img src="https://picsum.photos/seed/peru-2/600/450" alt="Cusco" loading="lazy" />
+          <div class="foto-overlay"><span>Cusco</span></div>
+        </div>
+        <div class="foto-card" data-category="peru">
+          <img src="https://picsum.photos/seed/peru-3/600/450" alt="Lima" loading="lazy" />
+          <div class="foto-overlay"><span>Lima</span></div>
+        </div>
+        <div class="foto-card" data-category="peru">
+          <img src="https://picsum.photos/seed/peru-4/600/450" alt="Lago Titicaca" loading="lazy" />
+          <div class="foto-overlay"><span>Lago Titicaca</span></div>
+        </div>
+        <div class="foto-card" data-category="peru">
+          <img src="https://picsum.photos/seed/peru-5/600/450" alt="Valle Sagrado" loading="lazy" />
+          <div class="foto-overlay"><span>Valle Sagrado</span></div>
+        </div>
+        <div class="foto-card" data-category="peru">
+          <img src="https://picsum.photos/seed/peru-6/600/450" alt="Líneas de Nazca" loading="lazy" />
+          <div class="foto-overlay"><span>Líneas de Nazca</span></div>
+        </div>
+
+        <!-- BRASIL -->
+        <div class="foto-card" data-category="brasil">
+          <img src="https://picsum.photos/seed/brasil-1/600/450" alt="Río de Janeiro" loading="lazy" />
+          <div class="foto-overlay"><span>Río de Janeiro</span></div>
+        </div>
+        <div class="foto-card" data-category="brasil">
+          <img src="https://picsum.photos/seed/brasil-2/600/450" alt="Cristo Redentor" loading="lazy" />
+          <div class="foto-overlay"><span>Cristo Redentor</span></div>
+        </div>
+        <div class="foto-card" data-category="brasil">
+          <img src="https://picsum.photos/seed/brasil-3/600/450" alt="Florianópolis" loading="lazy" />
+          <div class="foto-overlay"><span>Florianópolis</span></div>
+        </div>
+        <div class="foto-card" data-category="brasil">
+          <img src="https://picsum.photos/seed/brasil-4/600/450" alt="Amazonia" loading="lazy" />
+          <div class="foto-overlay"><span>Selva Amazónica</span></div>
+        </div>
+        <div class="foto-card" data-category="brasil">
+          <img src="https://picsum.photos/seed/brasil-5/600/450" alt="Cataratas Iguazú" loading="lazy" />
+          <div class="foto-overlay"><span>Cataratas de Iguazú</span></div>
+        </div>
+        <div class="foto-card" data-category="brasil">
+          <img src="https://picsum.photos/seed/brasil-6/600/450" alt="Salvador Bahía" loading="lazy" />
+          <div class="foto-overlay"><span>Salvador de Bahía</span></div>
+        </div>
+
+      </div>
+
+      <div class="no-results" id="noResults" style="display:none">
+        <p>🔍 No encontramos fotos para tu búsqueda. Intenta con otro término.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ NOSOTROS ═══════════════════ -->
+  <section class="nosotros-section" id="nosotros">
+    <div class="container nosotros-inner">
+      <div class="nosotros-img">
+        <img src="https://picsum.photos/seed/travelers-happy/700/480" alt="Viajeros felices" loading="lazy" />
+        <div class="nosotros-badge">
+          <strong>15</strong>
+          <span>años de<br/>experiencia</span>
+        </div>
+      </div>
+      <div class="nosotros-text">
+        <p class="section-eyebrow">¿Quiénes somos?</p>
+        <h2 class="section-title">Creamos Memorias<br/>Que Duran Para Siempre</h2>
+        <p>En Viajes Andrade somos apasionados por los viajes. Llevamos más de 15 años diseñando experiencias únicas, personalizadas y sin contratiempos para familias, parejas y grupos.</p>
+        <p>Nuestro equipo de asesores está disponible en todo momento para guiarte desde la elección del destino hasta tu regreso a casa.</p>
+        <ul class="nosotros-list">
+          <li>✅ Paquetes todo incluido</li>
+          <li>✅ Precio garantizado</li>
+          <li>✅ Seguro de viaje incluido</li>
+        </ul>
+        <a href="#contacto" class="btn-primary">Conoce Nuestros Paquetes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TESTIMONIOS ═══════════════════ -->
+  <section class="testimonios-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Testimonios</p>
+        <h2 class="section-title">Lo Que Dicen Nuestros Viajeros</h2>
+      </div>
+      <div class="testimonios-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"El viaje a Cancún fue absolutamente mágico. Viajes Andrade se encargó de absolutamente todo. ¡Definitivamente volveremos!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=47" alt="Cliente" />
+            <div><strong>Sofía Martínez</strong><span>Cancún – Familia</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Guanajuato nos robó el corazón. El itinerario fue perfecto, los hoteles increíbles. El mejor servicio que hemos experimentado."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=12" alt="Cliente" />
+            <div><strong>Carlos & Ana López</strong><span>Guanajuato – Pareja</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Europa en 15 días fue un sueño hecho realidad. París, Roma, Barcelona… Todo perfectamente organizado. ¡100% recomendados!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=31" alt="Cliente" />
+            <div><strong>Mariana Reyes</strong><span>Europa – Amigos</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACTO ═══════════════════ -->
+  <section class="contacto-section" id="contacto">
+    <div class="container contacto-inner">
+      <div class="contacto-info">
+        <p class="section-eyebrow">Contáctanos</p>
+        <h2 class="section-title">¿Listo Para Viajar?<br/>Hablemos</h2>
+        <p>Déjanos tus datos y uno de nuestros asesores de viaje se pondrá en contacto contigo en menos de 24 horas.</p>
+        <div class="contact-items">
+          <div class="contact-item"><span>📞</span><div><strong>Teléfono</strong><p>+52 (55) 1234-5678</p></div></div>
+          <div class="contact-item"><span>📧</span><div><strong>Email</strong><p>info@viajesandrade.mx</p></div></div>
+          <div class="contact-item"><span>📍</span><div><strong>Oficina</strong><p>Ciudad de México, CDMX</p></div></div>
+          <div class="contact-item"><span>🕐</span><div><strong>Horario</strong><p>Lun–Sáb 9:00 – 19:00</p></div></div>
+        </div>
+      </div>
+      <form class="contacto-form" id="contactoForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" placeholder="+52 55 0000 0000" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Correo electrónico</label>
+          <input type="email" placeholder="tu@correo.com" required />
+        </div>
+        <div class="form-group">
+          <label>Destino de interés</label>
+          <select>
+            <option value="">Selecciona un destino…</option>
+            <option>Cancún</option>
+            <option>Pueblos Mágicos</option>
+            <option>Guanajuato</option>
+            <option>Europa</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mensaje</label>
+          <textarea rows="4" placeholder="Cuéntanos sobre tu viaje ideal…"></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">Enviar Mensaje ✈</button>
+        <p class="form-note">Al enviar, aceptas nuestros términos de privacidad.</p>
+        <div class="form-success" id="formSuccess">
+          ✅ ¡Gracias! Te contactaremos muy pronto.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">✈</span>
+          <span class="logo-text">Viajes<strong>Andrade</strong></span>
+        </a>
+        <p>Tu agencia de confianza para explorar México y el mundo con estilo, comodidad y seguridad.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="https://wa.me/5215512345678" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Destinos</h4>
+        <ul>
+          <li><a href="#galeria" data-filter="cancun">Cancún</a></li>
+          <li><a href="#galeria" data-filter="pueblos">Pueblos Mágicos</a></li>
+          <li><a href="#galeria" data-filter="guanajuato">Guanajuato</a></li>
+          <li><a href="#galeria" data-filter="europa">Europa</a></li>
+          <li><a href="#galeria" data-filter="colombia">Colombia</a></li>
+          <li><a href="#galeria" data-filter="peru">Perú</a></li>
+          <li><a href="#galeria" data-filter="brasil">Brasil</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Aviso de Privacidad</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Recibe ofertas exclusivas y tips de viaje.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="tu@correo.com" />
+          <button>Suscribir</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Viajes Andrade. Todos los derechos reservados. Hecho con ❤️ en México.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <button class="lightbox-prev" id="lightboxPrev">‹</button>
+    <button class="lightbox-next" id="lightboxNext">›</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/5215512345678?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20paquetes%20de%20viaje." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Cotiza tu viaje por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float-label">Cotiza tu viaje</span>
+  </a>
+
+</body>
+</html>
+
